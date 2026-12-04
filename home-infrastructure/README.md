@@ -4,9 +4,9 @@ One server at home handles our files, photos, media, and household tasks, and ho
 
 ## The setup
 
-Physically, the server is a computer tucked away in a cabinet in my living room. The computer runs an operating system called Unraid that combines file storage, apps, and virtual machines in one platform. Storage is two 12 TB data disks with a third disk of the same size as parity, which protects the data in case of drive failures. In total, this provides about 24 TB of usable space.
+Physically, the server is a computer tucked away in a cabinet in my living room. The computer runs an operating system called [Unraid](https://unraid.net) that combines file storage, apps, and virtual machines in one platform. Storage is two 12 TB data disks with a third disk of the same size as parity, which protects the data in case of drive failures. In total, this provides about 24 TB of usable space.
 
-The apps run in Docker, a standard way of packaging a program so it runs in its own compartment, separate from the rest of the system. Outside access is controlled through a single entry point, a reverse proxy that routes each request to the right service and handles its security certificates. No addresses, hostnames, or access details appear on this page.
+The apps run in [Docker](https://www.docker.com), a standard way of packaging a program so it runs in its own compartment, separate from the rest of the system. Outside access is controlled through a single entry point, a reverse proxy that routes each request to the right service and handles its security certificates. No addresses, hostnames, or access details appear on this page.
 
 ## Why I run it the way I do
 
@@ -24,19 +24,19 @@ A program on the server keeps a local copy of my phone photo library, downloaded
 
 ### Media
 
-Plex is a media server, and it serves the library to the TVs and devices in the house and to family elsewhere: family photos and home videos, personal video projects, and a film and TV library.
+[Plex](https://www.plex.tv) is a media server, and it serves the library to the TVs and devices in the house and to family elsewhere: family photos and home videos, personal video projects, and a film and TV library.
 
 ### Household tasks
 
-Vikunja is an open-source task manager, and I run our own copy for household work. My wife and I and our AI agents work from the same boards, each under their own account. Agents act under a bot identity, so it is clear which tasks were added by an agent. This allows our household to manage our day-to-day tasks much like a team might in a workplace.
+[Vikunja](https://github.com/go-vikunja/vikunja) is an open-source task manager, and I run our own copy for household work. My wife and I and our AI agents work from the same boards, each under their own account. Agents act under a bot identity, so it is clear which tasks were added by an agent. This allows our household to manage our day-to-day tasks much like a team might in a workplace.
 
 ### Re-encoding video
 
-Video files vary a lot in how much space they take for the same picture quality. Tdarr is a tool that re-encodes video automatically against a set of rules. I ran it across the library to convert older files to a newer, smaller format, and it has let me reclaim terabytes of storage without replacing any disks.
+Video files vary a lot in how much space they take for the same picture quality. [Tdarr](https://github.com/HaveAGitGat/Tdarr) is a tool that re-encodes video automatically against a set of rules. I ran it across the library to convert older files to a newer, smaller format, and it has let me reclaim terabytes of storage without replacing any disks.
 
 ### Other apps
 
-Smaller services have come and gone around the main ones. A VPN endpoint lets me reach the home network from away if I ever need to work on the server remotely. A speed monitor tests the internet connection on a schedule and keeps the results, which helps show when an internet issue is on the provider's side. Home Assistant handles smart home automation, e.g., light and thermostat routines. Two services support the rest: DuckDNS keeps a public name pointed at our home connection even when its address changes, and SWAG is the reverse proxy package that routes outside requests to the right service and keeps its security certificates renewed.
+Smaller services have come and gone around the main ones. A VPN endpoint lets me reach the home network from away if I ever need to work on the server remotely. A speed monitor tests the internet connection on a schedule and keeps the results, which helps show when an internet issue is on the provider's side. [Home Assistant](https://www.home-assistant.io) handles smart home automation, e.g., light and thermostat routines. Two services support the rest: [DuckDNS](https://www.duckdns.org) keeps a public name pointed at our home connection even when its address changes, and [SWAG](https://github.com/linuxserver/docker-swag) is the reverse proxy package that routes outside requests to the right service and keeps its security certificates renewed.
 
 ### Backups
 

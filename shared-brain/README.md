@@ -16,7 +16,7 @@ All of this information exists somewhere already, but when it comes time to acce
 
 ## What I built
 
-The Shared Brain is a folder of Markdown files. Markdown is plain text with simple formatting marks, so any text editor can open the files. I read them in Obsidian, a notes app that works directly on a folder of Markdown files instead of locking them into its own database. A tool called Syncthing keeps the folder in sync between my [home server](../home-infrastructure/), my own devices, and a copy on the [agent's virtual machine](../personal-agent-operations/), over my local network.
+The Shared Brain is a folder of Markdown files. Markdown is plain text with simple formatting marks, so any text editor can open the files. I read them in [Obsidian](https://obsidian.md), a notes app that works directly on a folder of Markdown files instead of locking them into its own database. A tool called [Syncthing](https://github.com/syncthing/syncthing) keeps the folder in sync between my [home server](../home-infrastructure/), my own devices, and a copy on the [agent's virtual machine](../personal-agent-operations/), over my local network.
 
 There is no special format, no database, and no subscription. The files do not depend on any of these tools to stay readable. The vault is also backed up separately from syncing, because a bad edit syncs to every copy just as fast as a good one, so the backup has to live outside the sync system.
 
