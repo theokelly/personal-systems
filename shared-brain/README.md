@@ -44,6 +44,18 @@ Each stakeholder has a distinct role:
 | Agents | Maintain the vault: add new material, organize it, remove what has gone stale, and keep pages current. | They do this reliably; people do not. |
 | More than one agent | Work from the same vault. My wife's agent uses it too. | One correction then applies to everyone, instead of two private memories drifting apart. |
 
+How the three relate:
+
+```mermaid
+flowchart LR
+    A["<b>The agent</b><br/>Internal memory: notes, earlier<br/>conversations, earlier check results<br/>Private to the agent, and it ages"]
+    B["<b>Shared Brain</b><br/>Explanation only: decisions and why<br/>they were made, traps, connections<br/>between systems. Shared, and people<br/>can read and correct it"]
+    C["<b>Source systems</b><br/>The calendar for dates, the household<br/>task list for tasks, shared documents<br/>for plans. Where the live truth sits"]
+    A -->|works from and maintains| B
+    B -->|points to, never copies| C
+    A -->|checks current state| C
+```
+
 One rule governs what gets a page: pages hold explanation only. Decisions and why they were made, traps that cost me time once and should not cost me time again, and connections between systems that no single tool shows. When a page collects stale detail over time, the detail comes out and the explanation stays.
 
 Most of the hard part turned out to be editorial, not technical: deciding what deserves a page, who is allowed to write, and how a person stays able to check and correct what agents record about their own household. Plain files are what make those decisions changeable in practice. I have already changed the agents and tools working on this vault, and the files carried over each time. Knowledge kept inside an agent's own memory, or in a closed notes service, would have had to be exported, converted, or left behind at each change.
