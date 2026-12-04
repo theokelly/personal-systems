@@ -3,11 +3,12 @@
 These are write-ups of select systems I run at home, presented in the order they were built starting with the server that all other systems live on.
 
 ```mermaid
+%%{init: {'themeVariables': {'fontSize': '14px'}}}%%
 flowchart TD
     People["Household members<br/>read the knowledge base, direct the agent"]
     Agent["Personal agent<br/>runs the day-to-day work"]
     Brain["Shared Brain<br/>knowledge base in plain Markdown files"]
-    Infra["Home infrastructure<br/>server, virtual machines, storage, backups,<br/>and the household's other services"]
+    Infra["Home infrastructure<br/>server, virtual machines, storage, backups, and the household's other services"]
 
     People -->|talk to and direct| Agent
     People -->|read and correct| Brain

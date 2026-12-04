@@ -47,10 +47,11 @@ Each stakeholder has a distinct role:
 How the three relate:
 
 ```mermaid
+%%{init: {'themeVariables': {'fontSize': '14px'}}}%%
 flowchart LR
-    A["<b>The agent</b><br/>Internal memory: notes, earlier<br/>conversations, earlier check results<br/>Private to the agent, and it ages"]
-    B["<b>Shared Brain</b><br/>Explanation only: decisions and why<br/>they were made, traps, connections<br/>between systems. Shared, and people<br/>can read and correct it"]
-    C["<b>Source systems</b><br/>The calendar for dates, the household<br/>task list for tasks, shared documents<br/>for plans. Where the live truth sits"]
+    A["<b>The agent</b><br/>Internal memory: notes, earlier conversations,<br/>earlier check results. Private to the agent, and it ages"]
+    B["<b>Shared Brain</b><br/>Explanation only: decisions and why they were<br/>made, traps, connections between systems.<br/>Shared, and people can read and correct it"]
+    C["<b>Source systems</b><br/>The calendar for dates, the household task list<br/>for tasks, shared documents for plans.<br/>Where the live truth sits"]
     A -->|works from and maintains| B
     B -->|points to, never copies| C
     A -->|checks current state| C
