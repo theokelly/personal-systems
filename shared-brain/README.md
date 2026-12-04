@@ -38,9 +38,11 @@ shared-brain/
 
 Each stakeholder has a distinct role:
 
-- People read and direct. We decide what matters and check that pages are right. Agents do the filing, because people do not keep up with it, and a knowledge base that is not maintained goes stale.
-- Agents maintain the vault. They add new material, organize it, remove what has gone stale, and keep pages current. They do this reliably; people do not.
-- More than one agent can work from the same vault. My wife's agent uses it too. One correction then applies to everyone, instead of two private memories drifting apart.
+| Who | What they do | Why |
+| --- | --- | --- |
+| People | Read and direct. We decide what matters and check that pages are right. | People do not keep up with filing, and a knowledge base that is not maintained goes stale, so agents do the filing. |
+| Agents | Maintain the vault: add new material, organize it, remove what has gone stale, and keep pages current. | They do this reliably; people do not. |
+| More than one agent | Work from the same vault. My wife's agent uses it too. | One correction then applies to everyone, instead of two private memories drifting apart. |
 
 One rule governs what gets a page: pages hold explanation only. Decisions and why they were made, traps that cost me time once and should not cost me time again, and connections between systems that no single tool shows. When a page collects stale detail over time, the detail comes out and the explanation stays.
 
