@@ -55,6 +55,18 @@ By default, an agent works from notes: its memory, earlier conversations, and th
 
 To combat this, my agent works from the [Shared Brain](../shared-brain/) wherever the vault covers the topic, rather than from its own notes. The Shared Brain in turn points to the source systems that hold the current truth, the calendar for dates, the household task list for tasks, shared documents for plans, instead of copying their contents. Together, this means messages and actions rest on the current state of the underlying calendar, mailbox, or service, not on a note written weeks earlier.
 
+### Backing up the agent itself, so the setup can be rebuilt if the service disappears
+
+The sections above put my own hardware, files, and rules around the service. That only pays off if the setup can actually be rebuilt from those files, so the agent has a backup of its own, in two layers split by how sensitive the contents are.
+
+The first layer is function: the identity and instruction files, the customized skills and connectors, the monitoring scripts, and the definitions of the scheduled jobs. It lives in a private version control repository. Version control keeps every earlier version of a file, so a bad edit can be rolled back, and the files stay readable in any text editor. An allowlist decides what goes in: a written list of the exact files the backup may copy, so nothing else can slip in. Each copied file is recorded with a checksum, a short fingerprint computed from its contents, so a restored file can be checked against the original. Before anything is uploaded, the copies are scanned for credentials, and a hit stops the upload.
+
+The second layer is memory: the agent's memory files and my working documents. These carry personal detail, so they stay off code hosting services. They sync to my home server and from there into the same [off-site backup](../home-infrastructure/#backups) as the server's own files.
+
+Credentials are in neither layer. Passwords and login tokens are never backed up. The restore runbook lists each one to sign in to again, because a backup holding credentials is a liability rather than a recovery tool.
+
+The restore procedure is written down as a runbook and has been tested with a drill: a rebuild into a scratch directory from the backup alone, following the runbook step by step, with every checksum verified at the end. The backup refreshes nightly, and a check on the home server flags it if the newest copy is more than two days old.
+
 ## Controls
 
 - Access is staged. New access starts read-only and narrow, and widens only for a named purpose.
