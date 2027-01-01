@@ -10,7 +10,7 @@ The vault itself is private, so this page describes how it is set up and the rul
 
 ## The problem
 
-Household and personal knowledge ends up scattered. Some of it sits in chat threads, some in notes apps, and some in an agent's private memory, where no person can read it or correct it. The knowledge itself is mundane but important: a general inventory of what the household owns and where it is kept (including appliance models and warranty dates), which was useful during our recent move abroad and would be the starting point for an insurance claim; how the home network and the server are set up, which is needed every time the server is maintained or something in the network changes; and how the home runs, written for someone looking after it while we are away: how the heating works, where the water shutoff and the fuse box are, and how the plants or a pet are cared for.
+Household and personal knowledge ends up scattered. Some of it sits in chat threads, some in notes apps, and some in an agent's private memory, where no person can read it or correct it. The knowledge itself is mundane but important: a general inventory of what the household owns and where it is kept (including appliance models and warranty dates), which was useful during our recent move abroad and would be the starting point for an insurance claim; how the home network and the server are set up, which is needed every time the server is maintained or something in the network changes; and how the home runs, written for someone looking after it while we are away: how the heating works, where the water shutoff and the fuse box are, and how the plants or a pet are cared for. The scope has since grown beyond the home itself: the vault now also holds a page for each person the household deals with, and it records decisions and the reasoning behind them, so it has become the first place to check for a fact about our household, ahead of any agent's own notes.
 
 All of this information exists somewhere already, but when it comes time to access it, it is often challenging and tedious to locate. I’ve started building this Shared Brain in tandem with my agent to centralize it, and to provide easy access to my wife’s agent as well as future agents if I switch platforms.
 
@@ -32,6 +32,7 @@ shared-brain/
 |-- belongings/     one page per significant possession
 |-- people/         one page per person the household deals with
 |-- runbooks/       step-by-step procedures for jobs that come up more than once
+|-- templates/      page templates for the sections above
 |-- inbox/          new material waiting to be filed
 `-- attachments/    manuals, photos of rating plates, and other source files
 ```
