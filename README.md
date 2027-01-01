@@ -19,7 +19,7 @@ flowchart TD
 | Case study | What it covers |
 | --- | --- |
 | [Home infrastructure](home-infrastructure/) | A self-hosted home server: hosting a shared task system that people and agents both use, keeping the household's files and photos on our own disks, managing a media library, offering at-home system monitoring that costs nothing while idle, and relying on backups tested by real incidents. Everything above it in the stack runs here, alongside services this stack does not use. |
-| [Shared Brain](shared-brain/) | A knowledge base in plain Markdown files that people and AI agents share: one place for documentation about the home systems that is written down nowhere else, synced locally across devices, with a backup outside the sync system. |
+| [Shared Brain](shared-brain/) | A knowledge base in plain Markdown files that people and AI agents share: one place for what the household knows and has decided: how its systems work, the people it deals with, and the reasoning behind its choices, written down nowhere else, synced locally across devices, with a backup outside the sync system. |
 | [Personal agent operations](personal-agent-operations/) | How I run a personal AI agent: a self-built agent replaced by a commercial service; an always-on virtual machine of my own to reach services that block data center addresses; monitoring scripts that watch the home network from inside without AI token spend; memory in files I can read and correct; and human approval for anything that sends, pays, or deletes. |
 
 Related code: [job-search-pipeline](https://github.com/theokelly/job-search-pipeline), a pipeline for job discovery, fit scoring, and application-material generation, with human review before anything is submitted.
